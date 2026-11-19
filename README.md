@@ -9,112 +9,65 @@
 
 <p align="center">
   <a href="https://github.com/DenverCoder1/readme-typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com/?lines=Systems+Analyst;Systems+Engineering+Student;AI+%26+Automation;Backend+Developer;&center=true&width=500&height=45">
+    <img src="https://readme-typing-svg.herokuapp.com/?lines=Systems+Analyst;Systems+Engineering+Student;Local+AI+%26+Automation+Builder;Spec-Driven+AI+Workflows;&center=true&width=520&height=45">
   </a>
 </p>
 
 ## About Me
 
-I'm a Systems Analyst currently pursuing a degree in Systems Engineering at UTN-FRCU. My development focus is on automation, AI integration, and building intelligent agents (both reactive and evolutionary).
+I'm a **Systems Analyst** and **Systems Engineering student at UTN-FRCU**, and my daily driver is **Linux**.
 
-I specialize in orchestrating workflows and multi-agent systems by combining local LLMs (Ollama), Python GUIs (PyQt6), and workflow engines like N8N to solve practical problems. My daily driver and preferred environment is Linux.
+I learn best by building things: local AI tools, desktop utilities, workflow automations, and the occasional 2D game. Rather than collecting buzzwords, I focus on understanding problems, designing clear solutions, and shipping working prototypes.
 
-## 🕹️ The "I've touched this code" List 😅
-*Technologies I have hands-on experience with and survived to tell the tale.*
+### 🤖 AI-Assisted & Agentic Engineering (Supervised Internship — UTN-FRCU)
 
-### Programming Languages
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![C#](https://img.shields.io/badge/-C%23-239120?style=flat&logo=c-sharp&logoColor=white)
-![Pascal](https://img.shields.io/badge/-Pascal-0079D6?style=flat&logo=delphi&logoColor=white)
-![Lisp](https://img.shields.io/badge/-Lisp-3F4374?style=flat&logo=lisp&logoColor=white)
-![Prolog](https://img.shields.io/badge/-Prolog-E61B23?style=flat&logo=prolog&logoColor=white)
-![Bash](https://img.shields.io/badge/-Bash-4EAA25?style=flat&logo=gnu-bash&logoColor=white)
-![Smalltalk](https://img.shields.io/badge/-Smalltalk-00599C?style=flat&logo=smalltalk&logoColor=white)
-![TagUI](https://img.shields.io/badge/-TagUI-FF6B6B?style=flat&logo=robot&logoColor=white)
-![Matlab](https://img.shields.io/badge/-Matlab-e16737?style=flat&logo=matlab&logoColor=white)
+During my **Supervised Internship (Prácticas Supervisadas)**, I moved beyond basic prompting and worked with structured **agentic coding workflows** (using tools like **Antigravity**, **OpenCode**, and **Freebuff**) grounded in **Spec-Driven Development (SDD)**:
 
-### Web Technologies
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat&logo=react&logoColor=black)
-![Angular](https://img.shields.io/badge/-Angular-DD0031?style=flat&logo=angular&logoColor=white)
+- **Human-in-the-Loop Spec Gate:** Defining requirements, ADRs, and technical specifications *before* any implementation begins.
+- **Role-Isolated Multi-Agent Workflows:** Separating *Architect / Spec*, *Developer*, and *Independent QA Tester* into isolated sessions to avoid AI confirmation bias.
+- **Automated Verification:** Backing changes with parity suites, API tests, and Playwright E2E checks instead of trusting generated code blindly.
 
-### Databases
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-336791?style=flat&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
+I'm currently looking for my first role in tech where I can bring this curiosity, keep strengthening my fundamentals, and grow alongside an experienced team.
 
-### Frameworks & Tools
-![PyQt6](https://img.shields.io/badge/-PyQt6-41CD52?style=flat&logo=qt&logoColor=white)
-![ABP Framework](https://img.shields.io/badge/-ABP_Framework-6B1F82?style=flat&logo=.net&logoColor=white)
-![N8N](https://img.shields.io/badge/-N8N-EA4B71?style=flat&logo=n8n&logoColor=white)
-![Simio](https://img.shields.io/badge/-Simio-FF6B35?style=flat&logo=simulation&logoColor=white)
-![Vensim](https://img.shields.io/badge/-Vensim-CE3830?style=flat)
-![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat&logo=linux&logoColor=black)
+---
 
-### AI & Machine Learning Tools
-![Ollama](https://img.shields.io/badge/-Ollama-000000?style=flat&logo=ollama&logoColor=white)
-![LangChain](https://img.shields.io/badge/-LangChain-121212?style=flat&logo=chainlink&logoColor=white)
-![LM Studio](https://img.shields.io/badge/-LM_Studio-7C3AED?style=flat&logo=ai&logoColor=white)
-![Fooocus](https://img.shields.io/badge/-Fooocus-4F46E5?style=flat&logo=image&logoColor=white)
+## 🛠️ Project Showcase
 
-### Markup & Documentation
-![Markdown](https://img.shields.io/badge/-Markdown-000000?style=flat&logo=markdown&logoColor=white)
-![LaTeX](https://img.shields.io/badge/-LaTeX-008080?style=flat&logo=latex&logoColor=white)
+### Local AI & Desktop Tools
 
-## Project Portfolio
+- **[Llama Assistant](https://github.com/maximofraisinet/Llama-assistant)** — Lightweight Linux desktop virtual assistant (KDE/Wayland) with hold-to-talk voice capture, animated avatar, local STT/TTS, and interactive terminal command suggestions. *(Python · Linux · Kokoro · Whisper/Canary)*
+- **[ChatbotAI-Free](https://github.com/maximofraisinet/ChatbotAI-Free)** — Fully offline voice AI chatbot with classic and hands-free live modes, local LLMs, and multilingual speech. *(Python · Ollama · Faster-Whisper · Kokoro TTS)*
+- **[FreeVi](https://github.com/maximofraisinet/FreeVi)** — Turns PDF documents into narrated videos using local LLMs, neural voices, stock media, or AI-generated slides. *(Python · Ollama · Kokoro · Whisper)*
+- **[ChatAI-Free-Multimodel](https://github.com/maximofraisinet/ChatAI-Free-Multimodel)** — CLI tool where multiple local LLMs debate a topic across rounds to converge on a synthesized answer. *(Python · Ollama)*
 
-### Artificial Intelligence & Local LLMs
+### Automation, CLI & Side Quests
 
-#### [FreeVi](https://github.com/maximofraisinet/FreeVi)
-Generates engaging videos from PDF documents using local AI, Text-to-Speech (Kokoro & VibeVoice), and customizable visual sources.
+- **[Storage Inform](https://github.com/maximofraisinet/Storage-Inform)** — Linux CLI that scans disk usage (Docker, VMs, caches, toolchains, `.git` repos) and generates an actionable Markdown cleanup report. *(Python · Bash · Linux)*
+- **[MUNNER 2D](https://github.com/maximofraisinet/MUNNER-2D)** — Fast-paced 2D endless runner with unlockable characters, RPG-style perks, and casino minigames. *(Godot 4 · GDScript)*
+- **[Paper News](https://github.com/maximofraisinet/Papper-News)** & **[N8N Projects](https://github.com/maximofraisinet/N8N-Projects)** — Experiments extracting/summarizing arXiv papers and automating workflows. *(N8N · TagUI · Python)*
+- **[Transcribineitor](https://github.com/maximofraisinet/Transcribineitor)** — Local audio and video transcription utility. *(Python)*
 
-#### [ChatBotAI-Free](https://github.com/maximofraisinet/ChatbotAI-Free)
-A fully offline voice chatbot powered by local LLMs (Ollama), real-time speech recognition (faster-whisper), and high-quality neural TTS. Includes classic chat and hands-free live mode.
+<details>
+<summary>🎓 University & Early Prototypes (UTN-FRCU)</summary>
 
-#### [ChatAI-Free-Multimodel (CAFM)](https://github.com/maximofraisinet/ChatAI-Free-Multimodel)
-A CLI tool that orchestrates a multi-agent debate using local LLMs via Ollama. Multiple AI instances discuss a topic across several rounds to converge on a synthesized consensus answer.
+Coursework projects exploring AI agents, search algorithms, and software engineering foundations:
+- **[Evolutive Virtual Pet](https://github.com/maximofraisinet/Evlutive-pet)**, **[Reactive Vacuuming Agent](https://github.com/maximofraisinet/Reactive-vacuuming-agent)** & **[Tree Solver](https://github.com/maximofraisinet/tree-solver)** — AI agent & search algorithm visualizations.
+- **[App-BE](https://github.com/Desarrollo-de-Software-2024-Gadea/App-BE)** — University software engineering team project (C# / ABP Framework / Angular).
+- **[Test Turing Bot](https://github.com/maximofraisinet/Test-Turing-LangChain)** — Early LangChain prompt-engineering prototype.
 
-#### [Transcribineitor](https://github.com/maximofraisinet/Transcribineitor)
-A tool for transcribing audio and video files using local AI, making content more accessible and searchable.
+</details>
 
-#### [Test Turing Bot (LangChain)](https://github.com/maximofraisinet/Test-Turing-LangChain)
-An experimental chatbot prototype built for university coursework using LangChain to explore prompt engineering for Turing-style tests.
+---
 
-### Intelligent Agents & Algorithms
+## 🎓 Academic Background
 
-#### [Evolutive Virtual Pet](https://github.com/maximofraisinet/Evlutive-pet)
-A model-based reflex agent developed for an AI university course. Simulates an agent that maintains an internal representation of its environment to survive.
+At **UTN-FRCU**, I've gone through multiple programming paradigms and survived to tell the tale 😅 — including **Functional (Lisp)**, **Logic (Prolog)**, **Object-Oriented (Smalltalk, C#)**, and **Imperative (Pascal)** programming, plus system simulation (**Simio**, **Vensim**).
 
-#### [Reactive Vacuuming Agent](https://github.com/maximofraisinet/Reactive-vacuuming-agent)
-A PyQt6 desktop application simulating a simple reflex agent cleaning a procedurally generated room with obstacles. Visualizes agent reaction capabilities in real-time.
-
-#### [Tree Solver](https://github.com/maximofraisinet/tree-solver)
-An interactive AI desktop application (PyQt6) for visualizing and solving tree search algorithms.
-
-### Automation, Web & Utilities
-
-#### [Paper News](https://github.com/maximofraisinet/Papper-News)
-An automated system that extracts, processes, and distributes scientific papers from arXiv. Combines TagUI for web automation and DeepSeek AI for intelligent content processing.
-
-#### [N8N Projects](https://github.com/maximofraisinet/N8N-Projects)
-Collection of workflow automation projects showcasing API integration capabilities, scheduling, and process optimization.
-
-#### [Storage Inform](https://github.com/maximofraisinet/Storage-Inform)
-A command-line tool that scans the entire Linux filesystem and generates a detailed, readable Markdown report about storage usage (containers, caches, packages, etc.) to help with cleanups.
-
-#### [App-BE](https://github.com/Desarrollo-de-Software-2024-Gadea/App-BE)
-Backend application developed with C#, Angular, and ABP Framework, demonstrating enterprise-level application development.
-
-## Academic Background
-
-Through my Systems Engineering studies at UTN-FRCU, I've explored various programming paradigms including Functional (Lisp), Logic (Prolog), Object-Oriented (Smalltalk, C#), and Imperative (Pascal) programming, alongside Simulation modeling (Simio, Vensim).
+---
 
 ## Contact
 
-Feel free to explore my repositories and reach out if you'd like to collaborate or discuss technology!
+Feel free to explore my repositories and reach out if you'd like to collaborate, chat about AI workflows, or discuss an opportunity!
 
 ---
 
