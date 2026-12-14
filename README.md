@@ -69,6 +69,9 @@ At **UTN-FRCU**, I've gone through multiple programming paradigms and survived t
 
 Feel free to explore my repositories and reach out if you'd like to collaborate, chat about AI workflows, or discuss an opportunity!
 
+- **LinkedIn:** [Máximo Exequiel Fraisinet](https://www.linkedin.com/in/m%C3%A1ximo-exequiel-fraisinet-256161288/)
+- **Location:** Concepción del Uruguay, Entre Ríos, Argentina
+
 ---
 
 <p align="center">
